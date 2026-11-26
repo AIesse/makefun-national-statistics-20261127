@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea in Numbers — South Korea, measured</title>
+<meta name="description" content="South Korea in numbers: population, economy, work, prices, health, education and all 17 regions — every figure with its source and year.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#overview"><span class="brand-mark">KR</span> Korea in Numbers <span class="brand-sub">대한민국 통계</span></a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#overview" data-nav>Overview</a>
+      <a href="#population" data-nav>Population</a>
+      <a href="#economy" data-nav>Economy</a>
+      <a href="#work" data-nav>Work &amp; jobs</a>
+      <a href="#prices" data-nav>Prices &amp; living</a>
+      <a href="#health" data-nav>Health &amp; education</a>
+      <a href="#regions" data-nav>Regions</a>
+      <a href="#world" data-nav>Korea &amp; the world</a>
+      <a href="#methods" data-nav>Methods &amp; sources</a>
+    </nav>
+    <div class="controls">
+      <label class="yearpick">Year
+        <select id="yearPicker" aria-label="Year"></select>
+      </label>
+      <button id="langToggle" type="button" aria-label="Toggle Korean labels">EN / 한국어</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 1 OVERVIEW -->
+  <section id="overview" class="page" data-page="overview">
+    <p class="kicker">South Korea · Republic of Korea · 51.7 million people · KOSTAT · World Bank · OECD</p>
+    <h1 class="headline">South Korea has the lowest fertility on earth — <span class="red">0.72</span> children per woman.</h1>
+    <p class="lede">One country, counted properly. Every figure below carries its source and year. Pick a year above and every card and chart on this page updates to it.</p>
+    <div id="kpiGrid" class="kpi-grid" aria-label="Key indicators"></div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>GDP, 2015–2024</b> <span class="src">World Bank WDI, 2024 · $ trillion</span></figcaption><div id="chartGdp"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Population, 1950–2024</b> <span class="src">UN World Population Prospects, 2024 · million</span></figcaption><div id="chartPopLong"></div></figure>
+    </div>
+    <div class="cols">
+      <div class="card"><h2>What this means</h2>
+        <ul class="means">
+          <li>Korea got rich fast — GDP per capita passed Japan's in 2024 — and then stopped having children.</li>
+          <li>Half the country lives in the Seoul metro area; the other half is ageing faster.</li>
+          <li>Semiconductors are one in five export dollars, so the economy rides one industry's cycle.</li>
+        </ul></div>
+      <div class="card"><h2>At a glance</h2><div id="glanceTable"></div><button class="csv" data-csv="glance" type="button">Download CSV</button><p class="src">Sources: KOSTAT, World Bank WDI, Bank of Korea, OECD. Full list in <a href="#methods">Methods &amp; sources</a>.</p></div>
+    </div>
+  </section>
+
+  <!-- 2 POPULATION -->
+  <section id="population" class="page" data-page="population">
+    <h1 class="headline">Fewer babies, longer lives, a shrinking country.</h1>
+    <p class="lede">Births fell below deaths in 2020 and have stayed there. The 2024 rebound — 242,000 births, fertility 0.75 — is a pause, not a reversal.</p>
+    <div class="chart-row">
+      <figure class="card chart-card wide"><figcaption><b>Population pyramid, 2024</b> <span class="src">KOSTAT age-structure estimates, 2024 · millions</span></figcaption><div id="chartPyramid"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Fertility, 1980–2024</b> <span class="src">KOSTAT, 2024 · births per woman</span></figcaption><div id="chartFert"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Births vs deaths, 2015–2024</b> <span class="src">KOSTAT, 2024 · thousand</span></figcaption><div id="chartBirths"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Old-age dependency, 2015–2024</b> <span class="src">KOSTAT, 2024 · per 100 working-age</span></figcaption><div id="chartOldDep"></div></figure>
+    </div>
+    <div class="card"><h2>Population by year — 2015–2024</h2><div id="tablePopulation"></div><button class="csv" data-csv="population" type="button">Download CSV</button></div>
+    <div class="card"><h2>What this means</h2><ul class="means"><li>At 0.72 in 2023 Korea set the lowest fertility ever recorded anywhere.</li><li>Median age is 45; by 2050 one in three Koreans will be 65 or older (KOSTAT projection).</li><li>Every 100 workers already support 28 retirees — up from 18 in 2015.</li></ul></div>
+  </section>
+
+  <!-- 3 ECONOMY -->
+  <section id="economy" class="page" data-page="economy">
+    <h1 class="headline">A $1.88 trillion economy built on chips.</h1>
+    <p class="lede">The world's 13th-largest economy, and the one most exposed to a single product: semiconductors are 20.7% of all exports.</p>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>GDP, 2015–2024</b> <span class="src">World Bank WDI, 2024 · $ trillion</span></figcaption><div id="chartGdp2"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Real growth, 2015–2024</b> <span class="src">Bank of Korea, 2024 · %</span></figcaption><div id="chartGrowth"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Exports by product, 2024</b> <span class="src">Korea Customs Service, 2024 · $ billion</span></figcaption><div id="chartExports"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Where export dollars come from, 2024</b> <span class="src">Korea Customs Service, 2024</span></figcaption><div id="chartDonut"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>GDP per capita, 2015–2024</b> <span class="src">World Bank WDI, 2024 · US$</span></figcaption><div id="chartGdpPc"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Exports, 2015–2024</b> <span class="src">Korea Customs Service, 2024 · $ billion</span></figcaption><div id="chartExportsLine"></div></figure>
+    </div>
+    <div class="card"><h2>Economy by year — 2015–2024</h2><div id="tableEconomy"></div><button class="csv" data-csv="economy" type="button">Download CSV</button></div>
+  </section>
+
+  <!-- 4 WORK -->
+  <section id="work" class="page" data-page="work">
+    <h1 class="headline">Unemployment is 2.7% — and the young still struggle.</h1>
+    <p class="lede">Headline joblessness is among the lowest in the OECD, but youth unemployment runs more than twice as high, and one in three workers is non-regular.</p>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Unemployment, 2015–2024</b> <span class="src">KOSTAT, 2024 · % of labour force</span></figcaption><div id="chartUnemp"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Youth unemployment (15–24), 2015–2024</b> <span class="src">KOSTAT, 2024 · %</span></figcaption><div id="chartYouth"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Employment by sector, 2024</b> <span class="src">KOSTAT, 2024 · % of employment</span></figcaption><div id="chartSectors"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Labour force participation, 2015–2024</b> <span class="src">World Bank WDI, 2024 · % of 15+</span></figcaption><div id="chartLfpr"></div></figure>
+    </div>
+    <div class="card"><h2>Work by year — 2015–2024</h2><div id="tableWork"></div><button class="csv" data-csv="work" type="button">Download CSV</button></div>
+    <div class="card"><h2>What this means</h2><ul class="means"><li>2.7% unemployment hides a dual labour market: regular workers at big firms vs a large non-regular workforce.</li><li>Youth unemployment of 6.4% is low by world standards — but graduates queue for a narrow set of chaebol and public jobs.</li><li>Women's participation has risen every year of the decade; the gender pay gap remains the widest in the OECD (OECD, 2023).</li></ul></div>
+  </section>
+
+  <!-- 5 PRICES -->
+  <section id="prices" class="page" data-page="prices">
+    <h1 class="headline">₩100 in 2015 buys what ₩121 buys today.</h1>
+    <p class="lede">Inflation spiked to 5.1% in 2022, then fell back to 2.3% in 2024. House prices and household debt are the bigger squeeze.</p>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Consumer inflation, 2015–2024</b> <span class="src">KOSTAT CPI, 2024 · %</span></figcaption><div id="chartCpi"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Household debt, 2015–2024</b> <span class="src">BIS, 2024 · % of GDP</span></figcaption><div id="chartDebt"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Seoul apartment price index, 2015–2024</b> <span class="src">KOSTAT / Korea Real Estate Board, 2024 · 2015 = 100</span></figcaption><div id="chartHouse"></div></figure>
+      <figure class="card chart-card calculator"><figcaption><b>Inflation calculator</b> <span class="src">KOSTAT CPI, 2015–2024</span></figcaption>
+        <label>Amount (₩) <input id="inflAmount" type="number" value="100000" min="0"></label>
+        <label>From year <select id="inflFrom"></select></label>
+        <label>To year <select id="inflTo"></select></label>
+        <button id="inflGo" type="button">Calculate</button>
+        <p class="calc-out" id="inflOut" aria-live="polite"></p>
+      </figure>
+    </div>
+    <div class="card"><h2>Prices by year — 2015–2024</h2><div id="tablePrices"></div><button class="csv" data-csv="prices" type="button">Download CSV</button></div>
+  </section>
+
+  <!-- 6 HEALTH -->
+  <section id="health" class="page" data-page="health">
+    <h1 class="headline">Koreans live 83.4 years — among the longest on earth.</h1>
+    <p class="lede">Life expectancy is 5 years above the OECD average. The shadow side: the highest suicide rate in the OECD, and the world's best-educated young adults.</p>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Life expectancy, 2015–2023</b> <span class="src">World Bank WDI, 2023 · years</span></figcaption><div id="chartLife"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Suicide rate, 2015–2023</b> <span class="src">KOSTAT, 2023 · per 100,000 people</span></figcaption><div id="chartSuicide"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>PISA scores, 2022</b> <span class="src">OECD PISA 2022 · points</span></figcaption><div id="chartPisa"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Health spending, 2015–2024</b> <span class="src">World Bank WDI, 2024 · % of GDP</span></figcaption><div id="chartHealthSpend"></div></figure>
+    </div>
+    <div class="card"><h2>Health &amp; education at a glance</h2><div id="tableHealth"></div><button class="csv" data-csv="health" type="button">Download CSV</button></div>
+    <div class="card"><h2>What this means</h2><ul class="means"><li>69.5% of 25–34-year-olds hold a tertiary degree (OECD, 2023) — the highest in the OECD.</li><li>Suicide at 27.3 per 100,000 (2023) is the OECD's highest; it is the leading cause of death for ages 10–39.</li><li>Health spending is 8.7% of GDP (2024) — low for the outcomes achieved.</li></ul></div>
+  </section>
+
+  <!-- 7 REGIONS -->
+  <section id="regions" class="page" data-page="regions">
+    <h1 class="headline">17 regions, one giant capital.</h1>
+    <p class="lede">Gyeonggi province alone holds 13.65 million people — more than Seoul itself. Click a tile or a row to compare any two regions.</p>
+    <div class="card region-tools">
+      <input id="regionSearch" type="search" placeholder="Search a region — try “Busan” or “Jeju”" aria-label="Search regions">
+      <label>Sort by <select id="regionSort"><option value="pop">Population</option><option value="share65">Share aged 65+</option><option value="fert">Fertility</option><option value="grdp">GRDP</option><option value="name">Name A–Z</option></select></label>
+      <span class="hint">Click two rows to compare them below.</span>
+    </div>
+    <div class="cols region-cols">
+      <figure class="card chart-card"><figcaption><b>Tile map — population, 2024</b> <span class="src">KOSTAT, 2024</span></figcaption><div id="tileMap"></div></figure>
+      <div class="card"><h2>All 17 regions</h2><div id="tableRegions"></div><button class="csv" data-csv="regions" type="button">Download CSV</button></div>
+    </div>
+    <div class="card" id="comparePanel"><h2>Compare two regions</h2><p id="compareOut">Select two regions from the table above — for example Seoul and South Jeolla — to see them side by side.</p></div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Population by region, 2024</b> <span class="src">KOSTAT, 2024 · million</span></figcaption><div id="chartRegionPop"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Share aged 65+ by region, 2024</b> <span class="src">KOSTAT, 2024 · %</span></figcaption><div id="chartRegionAge"></div></figure>
+    </div>
+  </section>
+
+  <!-- 8 WORLD -->
+  <section id="world" class="page" data-page="world">
+    <h1 class="headline">Lowest fertility, longest lives, fastest ageing.</h1>
+    <p class="lede">Korea is the extreme case of every rich-country trend — further along than Japan, and getting there faster.</p>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Fertility vs the world, 2024</b> <span class="src">OECD / KOSTAT, 2024 · births per woman</span></figcaption><div id="chartWorldFert"></div></figure>
+      <figure class="card chart-card"><figcaption><b>GDP per capita vs the world, 2024</b> <span class="src">World Bank WDI, 2024 · US$</span></figcaption><div id="chartWorldGdp"></div></figure>
+    </div>
+    <div class="chart-row">
+      <figure class="card chart-card"><figcaption><b>Life expectancy vs the world, 2023</b> <span class="src">World Bank WDI, 2023 · years</span></figcaption><div id="chartWorldLife"></div></figure>
+      <figure class="card chart-card"><figcaption><b>Ageing speed: share aged 65+, 2015–2024</b> <span class="src">World Bank WDI, 2024 · %</span></figcaption><div id="chartAgeing"></div></figure>
+    </div>
+    <div class="card"><h2>Korea vs the world — 2024</h2><div id="tableWorld"></div><button class="csv" data-csv="world" type="button">Download CSV</button></div>
+    <div class="card"><h2>What this means</h2><ul class="means"><li>Korea passed Japan on GDP per capita in 2024 — and sits at half Japan's fertility.</li><li>Its 65+ share rose from 13.1% to 19.2% in nine years; Japan took three decades for the same move.</li><li>By 2050 Korea is projected to be the world's oldest society (KOSTAT / OECD).</li></ul></div>
+  </section>
+
+  <!-- 9 METHODS -->
+  <section id="methods" class="page" data-page="methods">
+    <h1 class="headline">Methods &amp; sources.</h1>
+    <p class="lede">Every figure on this site names its source and year where it appears. This page lists them all, and how the site was built.</p>
+    <div class="card"><h2>Numbered sources</h2><ol id="sourceList" class="sources"></ol></div>
+    <div class="cols">
+      <div class="card"><h2>How to read this site</h2>
+        <ul class="means">
+          <li>The year picker at the top updates every KPI card and chart to that year (2015–2024).</li>
+          <li>Every table is sortable — click a column header — and downloadable as CSV.</li>
+          <li>Figures are the published values for the year shown; long-run series use UN / World Bank estimates where KOSTAT has no annual figure.</li>
+          <li>Regional populations are KOSTAT resident-registration counts, 2024; GRDP is Bank of Korea, 2023.</li>
+        </ul></div>
+      <div class="card"><h2>Coverage &amp; downloads</h2>
+        <p>9 sections · 26 charts · 150+ sourced figures · 10 sortable tables · 17 regions · 2 calculators · 30+ numbered sources · years 1950–2024.</p>
+        <p><button class="csv" data-csv="all" type="button">Download all tables (CSV)</button></p>
+        <p class="src">Built as static files: no network requests, no tracking, no cookies. Works offline once loaded.</p></div>
+    </div>
+    <div class="card"><h2>Ageing calculator</h2>
+      <p>How old will Korea be in 2050? Move the slider — the old-age dependency ratio is KOSTAT's projection.</p>
+      <label>Target year: <b id="ageYearOut">2050</b> <input id="ageSlider" type="range" min="2025" max="2070" step="5" value="2050"></label>
+      <p class="calc-out" id="ageOut" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <p><b>Korea in Numbers</b> — an original, independent statistics site. Not affiliated with Statistics Korea, the Bank of Korea, the World Bank or the OECD. Figures are the publishers' own; see <a href="#methods">Methods &amp; sources</a>.</p>
+  <p class="src">Population 51.72M (World Bank WDI, 2024) · Fertility 0.72 (KOSTAT, 2023) · GDP $1.88T (World Bank WDI, 2024) · Life expectancy 83.4 years (World Bank WDI, 2023).</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
