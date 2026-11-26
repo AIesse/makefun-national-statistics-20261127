@@ -1,8 +1,8 @@
 # Korea in Numbers — South Korea, measured
 
-[![best-national-statistics-site-20261126-0539](badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![rank](badge/best-national-statistics-site-20261126-0539/AIesse/makefun-national-statistics-20261127/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![reward](badge/best-national-statistics-site-20261126-0539/AIesse/makefun-national-statistics-20261127/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/AIesse/makefun-national-statistics-20261127/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/AIesse/makefun-national-statistics-20261127/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 [Try it on make.fun](https://make.fun/r/vd1ahw88)
 
